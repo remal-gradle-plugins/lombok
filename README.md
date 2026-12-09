@@ -11,7 +11,7 @@ Usage:
 <!--plugin-usage:name.remal.lombok-->
 ```groovy
 plugins {
-    id 'name.remal.lombok' version '3.2.2'
+    id 'name.remal.lombok' version '3.2.3'
 }
 ```
 <!--/plugin-usage-->
